@@ -2,7 +2,7 @@
 
 A data analytics and visualization project exploring Chicago's Divvy bike-sharing system using historical trip data from **2013–2025**. The project combines data preparation, exploratory analysis, Tableau dashboards, and business-focused insights to investigate ridership, station activity, demand patterns, and estimated sales revenue.
 
-> **Portfolio note:** The complete dataset is approximately 6 GB and the packaged Tableau workbook is approximately 1 GB. The full workbook is therefore provided separately rather than stored in this GitHub repository. This repository is intended to showcase the analysis, report, dashboard design, and findings. Figures and estimates are those reported in the project analysis.
+> **Portfolio note:** The complete dataset is approximately 6 GB and the packaged Tableau workbook is approximately 1 GB. The full workbook is therefore provided separately rather than stored in this GitHub repository.
 
 ## Dashboard Preview
 
@@ -31,7 +31,6 @@ Sources:
 - [Divvy pricing](https://divvybikes.com/pricing)
 - [Data.gov – Divvy trips](https://catalog.data.gov/dataset/divvy-trips)
 
-The older and newer datasets used different field names and formats. The project mapped fields to a common structure, cleaned and merged the data, and added analytical fields for trip duration, seasons, time-of-day categories, trip counts, and estimated revenue.
 
 ## Methodology
 
@@ -108,43 +107,12 @@ The Tableau dashboard includes:
 
 The full analytical report documents the project overview, objectives, data sources, data cleaning and merging workflow, problem statement, methodology, exploratory analysis, chart design decisions, findings, and Tableau dashboard.
 
-**Add the report file to this repository** (recommended PDF export for convenient viewing) and link it here:
-
-- `[Read the analytical report](report/Divvy-Analytical-Report.pdf)`
+[Read the analytical report](report/Divvy-Analytical-Report.pdf)
 
 ## Tableau Workbook
 
 The complete packaged Tableau workbook (`.twbx`) is large (approximately 1 GB) and is hosted separately.
 
-- **Full workbook download:** `[Add your Google Drive / OneDrive share link here]`
-- **Dashboard walkthrough video:** `[Optional: add video link]`
-- **Online interactive demo:** `[Optional: add Tableau Public link if you publish a reduced, public-safe demo]`
+- **Full workbook download:** [https://drive.google.com/file/d/1RmnrHNynH4r9hR-CDx5YSY7mG6sMxDyZ/view]
 
 The full project dataset is approximately 6 GB. The full workbook/data are not included in this GitHub repository.
-
-## Limitations & Notes
-
-- The trip dataset is large and spans source periods with different schemas; field standardization and merging were required.
-- The analysis uses pricing information as a basis to **estimate** revenue. Estimated revenue should not be treated as verified financial/accounting revenue.
-- The report notes missing electric-scooter data in some source records, which affects comparison and revenue interpretation.
-- The findings reflect the time coverage and assumptions described in the analytical report.
-
-## Tools & Skills
-
-- **Tableau Desktop:** Dashboard development, KPI calculations, calculated fields, maps, box plots, filters, ranking, Top-N parameter, tooltips, and dashboard/story design.
-- **Python:** Data cleaning, file processing, field harmonization, and merging.
-- **Data analytics:** Exploratory data analysis, trend analysis, demand analysis, station comparisons, and revenue estimation.
-- **Data storytelling:** Translating analysis into business-oriented insights and recommendations.
-
-## Contributors
-
-Group project contributors as listed in the analytical report:
-
-- Rehnuma Kainat
-- Shaharul Hisham Shah
-- Muhammed Sameer Waris
-- Hasan MD Mehedi
-
----
-
-*This repository presents a portfolio overview of the group project. For full context, methodology, detailed charts, and discussion, refer to the analytical report.*
